@@ -389,13 +389,6 @@ It is a simple example, but the concepts demonstrated here are fundamental to bu
 
 ---
 
-## 👨‍💻 Author
-
-**Ashutosh Maurya**
-
-Java | Spring Boot | Backend Development
-
----
 
 ## ⭐ If This Helped
 
